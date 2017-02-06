@@ -7,7 +7,7 @@ For this project, we thought it would be best to divide the group into 2 subgrou
 _**Frontend Contributions**_
 
 Leslie
-* Refinement
+* Code efinement
 * Aesthetically altered appearance of pages
 
 Yahia
