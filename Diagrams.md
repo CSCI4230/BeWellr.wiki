@@ -8,8 +8,6 @@
 
 [Login Sequence Diagram](https://drive.google.com/open?id=0B6na8u0gXx0FeFpFdW0tWE9Ea28)
 
-[Intervention Sequence Diagram](https://drive.google.com/open?id=0Bw_i-XpUCv_BRHBhZ1VoMjZmOWM)
-
 [Use Case 01](https://drive.google.com/open?id=1KZx6CNFPIEPuZCAMfKRMHWUwV9mBdPb-h5Onw2LBE3I)
 
 [Use Case 02](https://drive.google.com/open?id=1rY6_cIwzx1NS1CzAXwV3I8WPdoqrksq0H859P7xXmEo)
