@@ -4,7 +4,7 @@
 
 [Initial Class Diagram](https://drive.google.com/open?id=0Bw_i-XpUCv_BOHloYjR6V3dhSDg)
 
-[Register Sequence Diagram](https://drive.google.com/open?id=0B6na8u0gXx0FQWNoQW5RRmx3c1U)
+[Register Sequence Diagram](https://drive.google.com/file/d/0B6na8u0gXx0FOE9lUFZGOGpTLUE/view?usp=sharing)
 
 [Login Sequence Diagram](https://drive.google.com/open?id=0B6na8u0gXx0FeFpFdW0tWE9Ea28)
 
