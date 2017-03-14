@@ -8,6 +8,8 @@
 
 [Login Sequence Diagram](https://drive.google.com/open?id=0B6na8u0gXx0FeFpFdW0tWE9Ea28)
 
+[Delete Account Sequence Diagram](https://drive.google.com/open?id=0B9vRvb7OYbRabGdRRThFR0VNejQ)
+
 [Use Case 01](https://drive.google.com/open?id=1KZx6CNFPIEPuZCAMfKRMHWUwV9mBdPb-h5Onw2LBE3I)
 
 [Use Case 02](https://drive.google.com/open?id=1rY6_cIwzx1NS1CzAXwV3I8WPdoqrksq0H859P7xXmEo)
@@ -23,6 +25,7 @@
 [Use Case 07](https://drive.google.com/open?id=1KPBUPNmcJ5IuJJRXrzkUwmwXdKrKLzF3cPYodrHsJJU)
 
 [Use Case 08](https://drive.google.com/open?id=17EMCjZNAwroAMbjJc3wV91b7_my2AefRWqagIfVAUAo)
+
 
 
 
