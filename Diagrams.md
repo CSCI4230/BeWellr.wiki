@@ -8,7 +8,7 @@
 
 [Login Sequence Diagram](https://drive.google.com/open?id=0B6na8u0gXx0FeFpFdW0tWE9Ea28)
 
-[Delete Account Sequence Diagram](https://drive.google.com/open?id=0B9vRvb7OYbRabGdRRThFR0VNejQ)
+[Delete Account Sequence Diagram](https://drive.google.com/open?id=0B9vRvb7OYbRaT2lKZFlIbm8tZkE)
 
 [Use Case 01](https://drive.google.com/open?id=1KZx6CNFPIEPuZCAMfKRMHWUwV9mBdPb-h5Onw2LBE3I)
 
